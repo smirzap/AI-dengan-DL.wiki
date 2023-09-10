@@ -3,8 +3,8 @@ Berikut adalah daftar salah tulis beserta perbaikan pada buku "**Kecerdasan Buat
 Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis via _learnedmachines@gmail.com_
 
 ## BAB 1
-#### Halaman 4, Gambar 1.1
-:memo: Tertulis pada kotak proses ke-3: "_Penggunaan Model_" :arrow_right: seharusnya: "_Pendistribusian Model_"
+#### Halaman 4
+:memo: Tertulis pada kotak proses ke-3 Gambar 1.1 : "_Penggunaan Model_" :arrow_right: seharusnya: "_Pendistribusian Model_"
 
 ## BAB 6
 
