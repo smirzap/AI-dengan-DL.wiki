@@ -8,17 +8,16 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 
 ## BAB 6
 
-#### Halaman 57, catatan kaki no. 15
-:memo: Tertulis: "_(False **Negatif**) akan bertambah._" :arrow_right: seharusnya: "_(False **Positif**) akan bertambah._"
+#### Halaman 57
+:memo: Catatan kaki no. 15 tertulis: "_(False **Negatif**) akan bertambah._" :arrow_right: seharusnya: "_(False **Positif**) akan bertambah._"
 
-#### Halaman 61, paragraf ke-1
-:memo: Tertulis: "_...dengan menggunakan library **Panda**_" :arrow_right: seharusnya: "_...dengan menggunakan library **Pandas**_"
+#### Halaman 61
+:memo: Paragraf ke-1 tertulis: "_...dengan menggunakan library **Panda**_" :arrow_right: seharusnya: "_...dengan menggunakan library **Pandas**_"
 
-#### Halaman 61, paragraf ke-2
-:memo: Tertulis: "_...disediakan oleh **dari** library Pandas._" :arrow_right: seharusnya: "_...disediakan oleh library Pandas_."
+:memo: Paragraf ke-2 tertulis: "_...disediakan oleh **dari** library Pandas._" :arrow_right: seharusnya: "_...disediakan oleh library Pandas_."
 
-#### Halaman 64, paragraf ke-4
-:memo: Tertulis: "_Berikut tiga fungsi dari **Sklean**..._" :arrow_right: seharusnya: "_Berikut tiga fungsi dari **Sklearn**..._"
+#### Halaman 64
+:memo: Paragraf ke-4 tertulis: "_Berikut tiga fungsi dari **Sklean**..._" :arrow_right: seharusnya: "_Berikut tiga fungsi dari **Sklearn**..._"
 
 
 
