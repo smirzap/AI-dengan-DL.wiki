@@ -1,5 +1,3 @@
-# Daftar Errata
-
 Berikut adalah daftar salah tulis beserta perbaikan pada buku "**Kecerdasan Buatan dengan Deep Learning**".
 
 Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis via _learnedmachines@gmail.com_
