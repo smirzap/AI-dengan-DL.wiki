@@ -1,4 +1,4 @@
-Berikut adalah daftar salah tulis beserta perbaikan pada buku "**Kecerdasan Buatan dengan Deep Learning**".
+Berikut adalah daftar errata dan perbaikan serta penjelasan lanjut pada buku "**Kecerdasan Buatan dengan Deep Learning**".
 
 Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis via _learnedmachines@gmail.com_
 
@@ -24,7 +24,7 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 #### Halaman 170
 :memo: Gambar 10.9 yang benar adalah di bawah ini:
 
-![image](https://github.com/smirzap/AI-dengan-DL/assets/96690382/cb4a0f01-f290-4d5a-a593-c8000bebded0)
+![image](https://github.com/smirzap/AI-dengan-DL/assets/96690382/de053a33-25ac-4023-a51d-618fa8dcfb7f)
 
 #### Halaman 171
 :memo: Pada nomor 3 dalam penghitungan nilai normalisasi, hasil penghitungan tertulis: **-1,7** :arrow_right: seharusnya: **-1,6**
@@ -38,4 +38,8 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 
 :memo: Gambar 10.11 yang benar adalah di bawah ini:
 
-![image](https://github.com/smirzap/AI-dengan-DL/assets/96690382/73b085e0-944f-4884-a291-074dcad3eb0d)
+![image](https://github.com/smirzap/AI-dengan-DL/assets/96690382/e446c5c3-d9c5-4338-a8f8-ebfae4a72c3a)
+
+
+
+
