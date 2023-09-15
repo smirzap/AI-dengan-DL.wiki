@@ -34,7 +34,7 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 
 :memo: Paragraf ke-1 di akhir kalimat "...menggunakan Eq. 73 dan Eq. 74." **terdapat catatan kaki** berikut: 
 
-"_Eq. 73 dan Eq. 74 diterapkan dengan vektor variabel input **x<sup>(i)</sup>** merupakan vektor nilai fungsi aktivasi pada suatu neuron terhadap masing-masing example dalam Mini-Batch, sedangkan nilai rata-rata dan deviasi standar dihitung dari nilai-nilai fungsi aktivasi tersebut. Contoh ini memperlihatkan batchnorm untuk neuron _**a<sub>4</sub>**_. Untuk penghitungan neuron-neuron yang lain dapat dilihat pada [file Excel berikut](https://github.com/smirzap/AI-dengan-DL/raw/b9f9b44db4d634dcca011296d4af6dd327bc141e/data/penghitungan_batchnorm.xlsx)._"
+"_Vektor variabel input **x<sup>(i)</sup>** merupakan vektor dari nilai-nilai fungsi aktivasi **pada suatu neuron** terhadap masing-masing example dalam Mini-Batch, sedangkan nilai rata-rata dan deviasi standar dihitung dari nilai-nilai fungsi aktivasi tersebut. Contoh ini memperlihatkan batchnorm untuk neuron a<sub>4</sub>. Untuk penghitungan neuron-neuron yang lain dapat dilihat pada [file Excel berikut](https://github.com/smirzap/AI-dengan-DL/raw/b9f9b44db4d634dcca011296d4af6dd327bc141e/data/penghitungan_batchnorm.xlsx)._"
 
 :memo: Gambar 10.11 yang benar adalah di bawah ini:
 
