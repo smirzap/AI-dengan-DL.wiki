@@ -19,6 +19,21 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 #### Halaman 64
 :memo: Paragraf ke-4 tertulis: "_Berikut tiga fungsi dari **Sklean**..._" :arrow_right: seharusnya: "_Berikut tiga fungsi dari **Sklearn**..._"
 
+## BAB 7
+
+#### Halaman 84
+:memo: Rumus **MAE** tepat di bawah Paragraf ke-3 tidak diperlukan.
+
+## BAB 8
+
+#### Halaman 114
+:memo: Paragraf ke-2 tertulis: "_...pada **Gambar 4.5**_" :arrow_right: seharusnya: "_...pada **Gambar 4.6**_."
+
+## BAB 9
+
+#### Halaman 125
+:memo: Eq. 40 baris ke-2 tertulis: "_z = (0 x 0,2)..._" :arrow_right: seharusnya: "_z = (0 x 0)_..."
+
 ## BAB 10
 
 #### Halaman 170
