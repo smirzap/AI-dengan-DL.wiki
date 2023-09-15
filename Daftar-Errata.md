@@ -22,9 +22,7 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 ## BAB 10
 
 #### Halaman 170
-:memo: Gambar 10.9 yang benar adalah di bawah ini:
-
-![image](https://github.com/smirzap/AI-dengan-DL/assets/96690382/de053a33-25ac-4023-a51d-618fa8dcfb7f)
+:memo: Pada Gambar 10.9 terdapat kesalahan nama kolom Berat (norm) yang seharusnya Gaji (norm). Kemudian terdapat perbaikan hitungan nilai normalisasi pada tinggi. Gambar yang telah direvisi [bisa diunduh disini](https://github.com/smirzap/AI-dengan-DL/blob/164205fd07bf6afca7117d61a6b08a84f0baef33/gambar/Gambar%2010_9%20revisi.jpg).
 
 #### Halaman 171
 :memo: Pada nomor 3 dalam penghitungan nilai normalisasi, hasil penghitungan tertulis: **-1,7** :arrow_right: seharusnya: **-1,6**
