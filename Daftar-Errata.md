@@ -22,7 +22,7 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 ## BAB 10
 
 #### Halaman 170
-:memo: Pada Gambar 10.9 terdapat kesalahan nama kolom Berat (norm) yang seharusnya Gaji (norm). Kemudian terdapat perbaikan hitungan nilai normalisasi pada tinggi. Gambar yang telah direvisi [bisa diunduh disini](https://github.com/smirzap/AI-dengan-DL/blob/164205fd07bf6afca7117d61a6b08a84f0baef33/gambar/Gambar%2010_9%20revisi.jpg).
+:memo: Pada Gambar 10.9 terdapat kesalahan nama kolom Berat (norm) yang seharusnya Gaji (norm). Kemudian terdapat perbaikan hitungan nilai normalisasi pada tinggi :arrow_right: gambar yang telah direvisi [bisa diunduh disini](https://github.com/smirzap/AI-dengan-DL/blob/164205fd07bf6afca7117d61a6b08a84f0baef33/gambar/Gambar%2010_9%20revisi.jpg).
 
 #### Halaman 171
 :memo: Pada nomor 3 dalam penghitungan nilai normalisasi, hasil penghitungan tertulis: **-1,7** :arrow_right: seharusnya: **-1,6**
@@ -34,9 +34,8 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 
 "_Vektor variabel input **x<sup>(i)</sup>** merupakan vektor dari nilai-nilai fungsi aktivasi **pada suatu neuron** terhadap masing-masing example dalam Mini-Batch, sedangkan nilai rata-rata dan deviasi standar dihitung dari nilai-nilai fungsi aktivasi tersebut. Contoh ini memperlihatkan batchnorm untuk neuron a<sub>4</sub>. Untuk penghitungan neuron-neuron yang lain dapat dilihat pada [file Excel berikut](https://github.com/smirzap/AI-dengan-DL/raw/b9f9b44db4d634dcca011296d4af6dd327bc141e/data/penghitungan_batchnorm.xlsx)._"
 
-:memo: Gambar 10.11 yang benar adalah di bawah ini:
+:memo: Pada Gambar 10.11 terdapat kesalahan hitung nilai normalisasi :arrow_right: gambar yang telah direvisi [bisa diunduh disini.](https://github.com/smirzap/AI-dengan-DL/blob/164205fd07bf6afca7117d61a6b08a84f0baef33/gambar/Gambar%2010_11%20revisi.jpg)
 
-![image](https://github.com/smirzap/AI-dengan-DL/assets/96690382/e446c5c3-d9c5-4338-a8f8-ebfae4a72c3a)
 
 
 
