@@ -34,6 +34,9 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 #### Halaman 125
 :memo: Eq. 40 baris ke-2 tertulis: "_z = (0 x 0,2)..._" :arrow_right: seharusnya: "_z = (0 x 0)_..."
 
+#### Halaman 148
+:memo: Catatan kaki nomor 25, ditambahkan kalimat: _"Pada Gambar 9.14 nilai piksel telah dinormalisasi menjadi nilai diantara 0 dan 1."_
+
 ## BAB 10
 
 #### Halaman 170
