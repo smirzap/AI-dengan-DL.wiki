@@ -66,7 +66,18 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 
 :memo: Pada Gambar 10.11 terdapat kesalahan hitung nilai normalisasi :arrow_right: gambar yang telah direvisi [bisa diunduh disini.](https://github.com/smirzap/AI-dengan-DL/blob/164205fd07bf6afca7117d61a6b08a84f0baef33/gambar/Gambar%2010_11%20revisi.jpg)
 
+## BAB 11
 
+#### Halaman 221
+
+:memo: Paragraf ke-5 tertulis: "_...DNN dengan **1** Hidden Layer..._" :arrow_right: seharusnya: "_...DNN dengan **2** Hidden Layer..._"
+
+:memo: Pada kode program baris ke-3 LeNet-5 tertulis: `input_shape=(32, 32, 1) `:arrow_right: seharusnya: `input_shape=(28, 28, 1) `
+**Catatan**: pada kode program di Google Colab, telah dilakukan padding pada gambar MNIST sehingga ukuran gambar menjadi `(32, 32)` sehingga `input_shape `ditulis sebagai `(32, 32, 1)` sesuai dengan arsitektur LeNet-5.
+
+#### Halaman 225
+
+:memo: Pada kode program baris ke-2 LeNet-5 tertulis: `input_shape=(32, 32, 1) `:arrow_right: seharusnya: `input_shape=(28, 28, 1) `
 
 
 
