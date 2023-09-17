@@ -37,7 +37,19 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 #### Halaman 148
 :memo: Catatan kaki nomor 25, ditambahkan kalimat: _"Pada Gambar 9.14 nilai piksel telah dinormalisasi menjadi nilai diantara 0 dan 1."_
 
+#### Halaman 150
+:memo: Kalimat pertama pada paragraf terakhir tertulis: "_...akan **terlilhat**..._" :arrow_right: seharusnya: "_...dengan menggunakan library **Pandas**_"
+
 ## BAB 10
+
+#### Halaman 158
+:memo: Semua kata **epochs** yang tertulis pada Paragraf ke-3, ke-4 dan ke-5 :arrow_right: seharusnya: **iterasi**
+
+#### Halaman 162
+:memo: Semua kata **epochs** yang tertulis pada Paragraf ke-4 :arrow_right: seharusnya: **iterasi**
+
+#### Halaman 163
+:memo: Semua kata **epochs** yang tertulis pada Paragraf ke-2 dan ke-5 :arrow_right: seharusnya: **iterasi**
 
 #### Halaman 170
 :memo: Pada Gambar 10.9 terdapat kesalahan nama kolom Berat (norm) yang seharusnya Gaji (norm). Kemudian terdapat perbaikan hitungan nilai normalisasi pada tinggi :arrow_right: gambar yang telah direvisi [bisa diunduh disini](https://github.com/smirzap/AI-dengan-DL/blob/164205fd07bf6afca7117d61a6b08a84f0baef33/gambar/Gambar%2010_9%20revisi.jpg).
