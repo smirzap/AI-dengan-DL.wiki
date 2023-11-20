@@ -79,5 +79,10 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 
 :memo: Pada kode program baris ke-2 LeNet-5 tertulis: `input_shape=(32, 32, 1) `:arrow_right: seharusnya: `input_shape=(28, 28, 1) `
 
+## BAB 12
 
+#### Halaman 245 
+:memo: Baris kode program no-1 tertulis: `from tensorflow.keras.model` :arrow_right: seharusnya: `from tensorflow.keras.models`
 
+#### Halaman 254
+:memo: Baris kode program no-5 tertulis: `from tensorflow.keras.model` :arrow_right: seharusnya: `from tensorflow.keras.models`
