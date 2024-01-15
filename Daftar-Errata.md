@@ -34,6 +34,11 @@ Jika Anda menemukan kesalahan tulis dll. pada buku, mohon menghubungi penulis vi
 #### Halaman 125
 :memo: Eq. 40 baris ke-2 tertulis: "_z = (0 x 0,2)..._" :arrow_right: seharusnya: "_z = (0 x 0)_..."
 
+#### Halaman 130 
+:memo: Baris ke-2 pada matriks penghitungan fungsi sigmoid tertulis: $`e^{0,2}`$, $`e^{0,4}`$, $`e^{1,3}`$ :arrow_right: seharusnya: $`e^{-0,2}`$, $`e^{-0,4}`$, $`e^{-1,3}`$ (revisi 15-Jan-2024)
+
+:memo: Baris ke-5 pada matriks penghitungan fungsi sigmoid tertulis: $`e^{-0,4}`$, $`e^{0,2}`$ :arrow_right: seharusnya: $`e^{0,4}`$, $`e^{-0,2}`$ (revisi 15-Jan-2024)
+
 #### Halaman 148
 :memo: Catatan kaki nomor 25, ditambahkan kalimat: _"Pada Gambar 9.14 nilai piksel telah dinormalisasi menjadi nilai diantara 0 dan 1."_
 
